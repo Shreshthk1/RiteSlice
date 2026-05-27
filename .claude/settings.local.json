@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(Start-Sleep -Seconds 3)",
+      "Bash(Get-Content \"C:\\\\Users\\\\Shreshth\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\e--Personal-Projects-RiteSlice\\\\ab320b69-9118-44fa-ae52-b89fcec3ec4d\\\\tasks\\\\bmh3a13b9.output\")",
+      "Bash(npx --yes playwright@latest chromium install)",
+      "Bash(node -e ' *)",
+      "Bash(cd /tmp)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Read(//c/Users/Shreshth/AppData/Local/Temp/**)",
+      "Read(//e//**)"
+    ]
+  }
+}
